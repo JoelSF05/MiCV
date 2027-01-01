@@ -1,0 +1,430 @@
+{
+  "seo": {
+    "image": "https://avatars.githubusercontent.com/u/188731788?v=4",
+    "title": "Joel Adolfo Simon Franco — Desarrollador Full-Stack & Estudiante de Ingeniería de Software",
+    "keywords": [
+      "Full-Stack Developer",
+      "Java",
+      "Spring Boot",
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "Node.js",
+      "Laravel",
+      "PostgreSQL",
+      "Ingeniería de Software",
+      "UTP",
+      "Perú"
+    ],
+    "description": "Estudiante de 7.º ciclo de Ingeniería de Software en la UTP, orientado al desarrollo Full-Stack, modelado de bases de datos y arquitectura de software."
+  },
+  "hero": {
+    "title": "Joel Adolfo Simon Franco",
+    "eyebrow": "Lima, Perú · Full-Stack & Ingeniería de Software",
+    "version": "v1.0",
+    "highlight": "Desarrollador Full-Stack",
+    "commandHint": "⌘K para abrir comandos",
+    "description": "Estudiante de 7.º ciclo de Ingeniería de Software en la UTP. Orientado al desarrollo de sistemas, modelado de bases de datos y arquitectura de software.",
+    "systemLabel": "joel.os"
+  },
+  "site": {
+    "url": "https://github.com/JoelSF05",
+    "name": "joel.os",
+    "theme": "dark",
+    "language": "es"
+  },
+  "skills": [
+    {
+      "id": 1,
+      "icon": "https://cdn.simpleicons.org/openjdk",
+      "name": "Java",
+      "category": "backend"
+    },
+    {
+      "id": 2,
+      "icon": "https://cdn.simpleicons.org/springboot",
+      "name": "Spring Boot",
+      "category": "backend"
+    },
+    {
+      "id": 3,
+      "icon": "https://cdn.simpleicons.org/angular",
+      "name": "Angular",
+      "category": "frontend"
+    },
+    {
+      "id": 4,
+      "icon": "https://cdn.simpleicons.org/typescript",
+      "name": "TypeScript",
+      "category": "frontend"
+    },
+    {
+      "id": 5,
+      "icon": "https://cdn.simpleicons.org/javascript",
+      "name": "JavaScript",
+      "category": "frontend"
+    },
+    {
+      "id": 6,
+      "icon": "https://cdn.simpleicons.org/html5",
+      "name": "HTML5",
+      "category": "frontend"
+    },
+    {
+      "id": 7,
+      "icon": "https://cdn.simpleicons.org/css3",
+      "name": "CSS3",
+      "category": "frontend"
+    },
+    {
+      "id": 8,
+      "icon": "https://cdn.simpleicons.org/nodedotjs",
+      "name": "Node.js",
+      "category": "backend"
+    },
+    {
+      "id": 9,
+      "icon": "https://cdn.simpleicons.org/php",
+      "name": "PHP",
+      "category": "backend"
+    },
+    {
+      "id": 10,
+      "icon": "https://cdn.simpleicons.org/laravel",
+      "name": "Laravel",
+      "category": "backend"
+    },
+    {
+      "id": 11,
+      "icon": "https://cdn.simpleicons.org/postgresql",
+      "name": "PostgreSQL",
+      "category": "database"
+    },
+    {
+      "id": 12,
+      "icon": "https://cdn.simpleicons.org/supabase",
+      "name": "Supabase",
+      "category": "database"
+    },
+    {
+      "id": 13,
+      "icon": "https://cdn.simpleicons.org/git",
+      "name": "Git",
+      "category": "tools"
+    },
+    {
+      "id": 14,
+      "icon": "https://cdn.simpleicons.org/github",
+      "name": "GitHub",
+      "category": "tools"
+    },
+    {
+      "id": 15,
+      "icon": "https://cdn.simpleicons.org/uml",
+      "name": "UML",
+      "category": "design"
+    }
+  ],
+  "contact": {
+    "links": [
+      {
+        "id": 1,
+        "url": "https://github.com/JoelSF05",
+        "icon": "bi-github",
+        "label": "GitHub"
+      },
+      {
+        "id": 2,
+        "url": "https://www.linkedin.com/in/joel-simon-franco-4a22b7341",
+        "icon": "bi-linkedin",
+        "label": "LinkedIn"
+      }
+    ],
+    "title": "Si estás interesado en colaborar o conectar, conversemos.",
+    "eyebrow": "Contacto"
+  },
+  "profile": {
+    "name": "Joel Adolfo Simon Franco",
+    "about": [
+      "Estudiante de 7.º ciclo de Ingeniería de Software en la Universidad Tecnológica del Perú (UTP). Orientado al desarrollo de sistemas, modelado de bases de datos y arquitectura de software con capacidades de trabajo colaborativo y aprendizaje continuo.",
+      "Capacidad de adaptación y aprendizaje autónomo de tecnologías emergentes de desarrollo web, con experiencia en trabajo en equipo bajo metodologías ágiles. Idiomas: Español (Nativo) e Inglés Avanzado (Nivel C1 – Certificado EF SET)."
+    ],
+    "links": [
+      {
+        "id": 1,
+        "url": "https://github.com/JoelSF05",
+        "icon": "bi-github",
+        "label": "GitHub"
+      },
+      {
+        "id": 2,
+        "url": "https://www.linkedin.com/in/joel-simon-franco-4a22b7341",
+        "icon": "bi-linkedin",
+        "label": "LinkedIn"
+      }
+    ],
+    "avatar": "https://avatars.githubusercontent.com/u/188731788?v=4",
+    "footer": "Made with ♥ by",
+    "status": "Full-Stack & Ingeniería de Software",
+    "actions": [
+      {
+        "id": 1,
+        "href": "#projects",
+        "icon": "arrow-right",
+        "label": "Ver proyectos",
+        "variant": "primary"
+      },
+      {
+        "id": 2,
+        "href": "https://github.com/JoelSF05",
+        "icon": "github",
+        "label": "GitHub",
+        "variant": "ghost"
+      }
+    ],
+    "contact": {
+      "email": "joel.simonfranco@gmail.com",
+      "phone": "+51970608688",
+      "phoneLabel": "970 608 688",
+      "whatsappUrl": "https://wa.me/51970608688"
+    },
+    "headline": "💻 Desarrollo Web & Software | 🎓 Fullstack Junior | 🤖 Software Engineer",
+    "location": "🌎 Lima, Perú",
+    "avatarAlt": "Foto de perfil de Joel Adolfo Simon Franco",
+    "shortName": "Joel",
+    "printAction": {
+      "icon": "bi-download",
+      "label": "Descargar CV en PDF"
+    },
+    "sourceAction": {
+      "url": "https://github.com/JoelSF05",
+      "icon": "bi-github",
+      "label": "Ver perfil de GitHub"
+    },
+    "displayHeadline": "Full-Stack · Bases de Datos · Arquitectura"
+  },
+  "projects": [
+    {
+      "id": 1,
+      "url": "https://ujmaya.org.pe/",
+      "name": "ONGD UJ MAYA",
+      "slug": "ongd-uj-maya",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Vite"
+      ],
+      "type": "Plataforma Web",
+      "image": "./assets/ujmaya-ong.jpg",
+      "links": [
+        {
+          "id": 1,
+          "url": "https://ujmaya.org.pe/",
+          "icon": "bi-box-arrow-up-right",
+          "label": "Ver sitio"
+        }
+      ],
+      "impact": "Visibilidad digital para programas sociales, escuela de negocios y red de voluntariado en Tacna y el sur del Perú.",
+      "category": "frontend",
+      "featured": true,
+      "imageAlt": "Captura de ONGD UJ MAYA",
+      "description": "Sitio web institucional para la ONGD UJ MAYA (Mujeres Transformando Vidas) en Tacna, Perú. Presenta su programa social, certificación MTPE, escuela de negocios, voluntariado Lumina Voluntarios e intervenciones comunitarias, desarrollado con React, Tailwind CSS y Framer Motion."
+    },
+    {
+      "id": 2,
+      "url": "https://github.com/Franco-ps04/EduClub_Frontend",
+      "name": "EduClub",
+      "slug": "educlub",
+      "tags": [
+        "Angular",
+        "Node.js",
+        "PostgreSQL",
+        "Supabase",
+        "GitHub"
+      ],
+      "type": "Plataforma Educativa Full-Stack",
+      "image": "./assets/edutaller.jpg",
+      "links": [
+        {
+          "id": 1,
+          "url": "https://github.com/Franco-ps04/EduClub_Frontend",
+          "icon": "bi-github",
+          "label": "Ver repositorio Frontend"
+        },
+        {
+          "id": 2,
+          "url": "https://github.com/Franco-ps04/EduClub_Backend",
+          "icon": "bi-github",
+          "label": "Ver repositorio Backend"
+        }
+      ],
+      "impact": "Gestión integral de talleres, inscripciones, asistencias, progreso y emisión de certificados para estudiantes.",
+      "category": "fullstack",
+      "featured": true,
+      "imageAlt": "Captura de la plataforma EduTaller",
+      "description": "Plataforma educativa web donde participé desarrollando los módulos de vista de alumnos en el frontend (Angular) y backend (Node.js), permitiendo la exploración de talleres, inscripción, seguimiento de asistencias, panel de progreso, descarga de certificados y persistencia en PostgreSQL (Supabase)."
+    },
+    {
+      "id": 3,
+      "url": "https://donaciones.ujmaya.org.pe/",
+      "name": "Sistema de Donaciones — ONGD UJ MAYA",
+      "slug": "sistema-donaciones-ong",
+      "tags": [
+        "PHP",
+        "Laravel",
+        "Full-Stack",
+        "Panel Admin"
+      ],
+      "type": "Web Application",
+      "image": "./assets/donaciones-ujmaya.jpg",
+      "links": [
+        {
+          "id": 1,
+          "url": "https://donaciones.ujmaya.org.pe/",
+          "icon": "bi-box-arrow-up-right",
+          "label": "Ver sitio"
+        },
+        {
+          "id": 2,
+          "url": "https://github.com/JoelSF05/Sistema_Donaciones_ONG",
+          "icon": "bi-github",
+          "label": "Ver repositorio"
+        }
+      ],
+      "impact": "Digitalización y control de donaciones y campañas solidarias para la ONGD UJ MAYA.",
+      "category": "fullstack",
+      "featured": true,
+      "imageAlt": "Captura del Sistema de Donaciones de ONGD UJ MAYA",
+      "description": "Plataforma web desarrollada de forma íntegra e individual en PHP/Laravel para la ONGD UJ MAYA. Gestiona campañas solidarias (como la Chocolatada Navideña), muestra eventos realizados con galería fotográfica, fechas y ubicaciones, e incluye un panel administrador para el registro y seguimiento de donaciones."
+    },
+    {
+      "id": 4,
+      "url": "https://rifas.ujmaya.org.pe/",
+      "name": "Sistema de Rifas — ONGD UJ MAYA",
+      "slug": "sistema-rifas-ong",
+      "tags": [
+        "PHP",
+        "Laravel",
+        "Full-Stack",
+        "Web Application"
+      ],
+      "type": "Web Application",
+      "image": "./assets/rifas-ujmaya.jpg",
+      "links": [
+        {
+          "id": 1,
+          "url": "https://rifas.ujmaya.org.pe/",
+          "icon": "bi-box-arrow-up-right",
+          "label": "Ver sitio"
+        },
+        {
+          "id": 2,
+          "url": "https://github.com/JoelSF05/Sistema_Rifas_ONG",
+          "icon": "bi-github",
+          "label": "Ver repositorio"
+        }
+      ],
+      "impact": "Automatización de campañas de recaudación y control de boletos de rifas solidarias para la ONGD UJ MAYA.",
+      "category": "fullstack",
+      "featured": true,
+      "imageAlt": "Captura del Sistema de Rifas de ONGD UJ MAYA",
+      "description": "Sistema web desarrollado de forma íntegra e individual en PHP/Laravel para la ONGD UJ MAYA, orientado a la administración de rifas solidarias, control de boletos, gestión de participantes y seguimiento de recaudación."
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "degree": "Ingeniería de Software",
+      "period": "03/2023 - Presente (7.º ciclo)",
+      "details": "Formación orientada al desarrollo de sistemas, modelado de bases de datos y arquitectura de software.",
+      "institution": "Universidad Tecnológica del Perú (UTP)"
+    },
+    {
+      "id": 2,
+      "degree": "CCNA: Introducción a las Redes",
+      "period": "Finalizado en agosto 2025",
+      "details": "Estudios sobre fundamentos de redes, direccionamiento IP, arquitectura de red y protocolos de comunicación.",
+      "institution": "Cisco Networking Academy / UTP"
+    }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "roles": [
+        {
+          "id": 1,
+          "title": "Desarrollador Full-Stack (Módulo de Alumnos) — Desarrollo Full-Stack / Sistemas Web",
+          "period": "08/2026 - Presente",
+          "description": [
+            "Participé generando los módulos de vista de alumnos en el frontend (Angular) y backend (Node.js), permitiendo la exploración de talleres, inscripción y seguimiento de asistencias.",
+            "Desarrollé el panel de progreso del alumno y la descarga de certificados.",
+            "Gestioné la persistencia de datos en PostgreSQL (Supabase) y el control de versiones en equipo mediante ramas, commits y pull requests en GitHub."
+          ]
+        }
+      ],
+      "company": "Proyecto Académico: EduClub (Plataforma Educativa)"
+    }
+  ],
+  "navigation": [
+    {
+      "id": 1,
+      "href": "#home",
+      "label": "Inicio"
+    },
+    {
+      "id": 2,
+      "href": "#projects",
+      "label": "Proyectos"
+    },
+    {
+      "id": 3,
+      "href": "#experience",
+      "label": "Experiencia"
+    },
+    {
+      "id": 4,
+      "href": "#education",
+      "label": "Educación"
+    },
+    {
+      "id": 5,
+      "href": "#certifications",
+      "label": "Certificaciones"
+    },
+    {
+      "id": 6,
+      "href": "#stack",
+      "label": "Stack"
+    },
+    {
+      "id": 7,
+      "href": "#contact",
+      "label": "Contacto"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "date": "Noviembre 2026",
+      "title": "EF SET English Certificate – Nivel C1 Advanced (70/100)",
+      "issuer": "EF Standard English Test (EF SET)",
+      "details": "Reading: C2 Proficient (83/100) · Listening: B2 Upper Intermediate (56/100)."
+    },
+    {
+      "id": 2,
+      "date": "Noviembre 2026",
+      "title": "Dominio de Excel (Nivel Avanzado – 30 horas)",
+      "issuer": "Universidad Peruana de Ciencias Aplicadas (UPC) / Becas Grupo Romero",
+      "details": "Culminación satisfactoria de la ruta de Dominio de Excel (30 horas lectivas)."
+    },
+    {
+      "id": 3,
+      "date": "04/2025 - 08/2025",
+      "title": "CCNA: Introducción a las redes",
+      "issuer": "Cisco Networking Academy / Universidad Tecnológica del Perú (UTP)",
+      "details": "Fundamentos de redes, direccionamiento IP, arquitectura de red y protocolos de comunicación."
+    }
+  ]
+}
