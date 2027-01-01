@@ -199,16 +199,13 @@ const renderProfile = (profile) => {
 const renderFooter = (profile) => {
   const root = document.getElementById("footer-root");
   if (!root) return;
-  const footer = profile.footer || "Made with ♥ by";
-  const [prefix = "Made with", suffix = "by"] = String(footer).split("♥");
+  const footer = profile.footer || "Made by";
 
   root.innerHTML = `
     <div class="container footer__container">
       ${renderContactLinks(profile.contact, "profile-contact--footer")}
       <p class="footer__text">
-        ${escapeHtml(prefix.trim())}
-        <span class="footer__heart" aria-label="amor" role="img">♥</span>
-        ${escapeHtml(suffix.trim())}
+        ${escapeHtml(footer.trim())}
         <span class="footer__name">${escapeHtml(profile.name || "Joel Adolfo Simon Franco")}</span>
       </p>
     </div>

@@ -25,4 +25,4 @@ Luego abre: [http://127.0.0.7:5500/index.html](http://127.0.0.7:5500/index.html)
 
 ---
 
-Made with ❤️ by **Joel Adolfo Simon Franco**
+Made by **Joel Adolfo Simon Franco**
